@@ -192,3 +192,134 @@ select:focus {
     border-color: var(--accent);
     background-color: var(--accent);
 }
+
+
+
+@font-face {
+    font-family: "Cormorant Local";
+    src: url("fonts/cormorant-cyrillic-ext.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4,
+                   U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+@font-face {
+    font-family: "Cormorant Local";
+    src: url("fonts/cormorant-cyrillic.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0301, U+0400-045F, U+0490-0491,
+                   U+04B0-04B1, U+2116;
+}
+
+@font-face {
+    font-family: "Cormorant Local";
+    src: url("fonts/cormorant-latin.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153,
+                   U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+                   U+0304, U+0308, U+0329, U+2000-206F,
+                   U+20AC, U+2122, U+2191, U+2193,
+                   U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Page content */
+
+.comparison-content {
+    max-width: 960px;
+    padding-top: 45px;
+    padding-bottom: 65px;
+    font-family: "Cormorant Local", Georgia, "Times New Roman", serif;
+}
+
+.comparison-header {
+    margin-bottom: 35px;
+}
+
+.comparison-label {
+    margin-bottom: 14px;
+    color: var(--muted);
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+}
+
+.comparison-page .page-title {
+    margin-top: 0;
+    font-family: "Cormorant Local", Georgia, serif;
+    font-size: 46px;
+    font-weight: 400;
+    letter-spacing: 0;
+}
+
+.comparison-intro {
+    max-width: 650px;
+    font-size: 22px;
+    line-height: 1.5;
+    color: var(--muted);
+}
+
+/* Comparison table */
+
+.comparison-table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    border-spacing: 0;
+    margin: 25px 0 35px;
+    font-family: "Cormorant Local", Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.comparison-table caption {
+    padding-bottom: 14px;
+    text-align: left;
+    color: var(--muted);
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.comparison-table th,
+.comparison-table td {
+    padding: 15px;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+}
+
+.comparison-table thead th {
+    background-color: var(--text);
+    color: var(--surface);
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.comparison-table tbody th {
+    width: 20%;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.comparison-table tbody tr:nth-child(odd) {
+    background-color: var(--background);
+}
+
+.comparison-table tbody tr:nth-child(even) {
+    background-color: var(--surface);
+}
+
+.comparison-note {
+    max-width: 760px;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 17px;
+}
