@@ -8,7 +8,9 @@
     --accent: #c9362b;
 }
 
-* {
+  *,
+*::before,
+*::after {
     box-sizing: border-box;
 }
 
