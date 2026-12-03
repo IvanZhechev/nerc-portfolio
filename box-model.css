@@ -110,8 +110,8 @@
 
 .box-card-second {
     position: relative;
+    margin: 32px auto 24px;
     padding: 65px 25px 25px;
     border: 2px solid var(--text);
     background-color: transparent;
 }
-
