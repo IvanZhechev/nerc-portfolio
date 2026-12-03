@@ -92,9 +92,13 @@
         font-size: 36px;
     }
 
-    .box-card-first {
-        padding: 22px;
-    }
+   .box-card-first {
+    margin: 24px auto 36px;
+}
+
+.box-card-second {
+    margin: 32px auto 24px;
+}
 
     .box-card-second {
         padding: 65px 20px 20px;
