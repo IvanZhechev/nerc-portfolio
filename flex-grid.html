@@ -1,0 +1,175 @@
+
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Flexbox і Grid — Nerc</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="flex-grid.css">
+</head>
+<body class="layout-page">
+
+    <header class="layout-header">
+        <div class="layout-shell layout-header__inner">
+
+            <a class="layout-header__brand" href="index.html">
+                Nerc — Особисте портфоліо та навчальні проєкти
+            </a>
+
+            <nav class="layout-nav" aria-label="Головна навігація">
+                <ul class="layout-nav__list">
+                    <li class="layout-nav__item">
+                        <a class="layout-nav__link" href="index.html">
+                            Головна
+                        </a>
+                    </li>
+
+                    <li class="layout-nav__item">
+                        <a class="layout-nav__link" href="projects.html">
+                            Проєкти
+                        </a>
+                    </li>
+
+                    <li class="layout-nav__item">
+                        <a class="layout-nav__link" href="comparison.html">
+                            Вебтехнології
+                        </a>
+                    </li>
+
+                    <li class="layout-nav__item">
+                        <a class="layout-nav__link" href="box-model.html">
+                            Блокова модель
+                        </a>
+                    </li>
+
+                    <li class="layout-nav__item">
+                        <a class="layout-nav__link layout-nav__link--current"
+                           href="flex-grid.html">
+                            Flexbox і Grid
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="layout-shell layout-main">
+
+        <section class="layout-intro">
+            <p class="layout-intro__label">
+                WEB DEVELOPMENT / 08.1
+            </p>
+
+            <h1 class="layout-intro__title">
+                Flexbox і CSS Grid
+            </h1>
+
+            <p class="layout-intro__description">
+                Два основні інструменти CSS для створення
+                зручних і структурованих вебмакетів.
+            </p>
+        </section>
+
+        <section class="work-section">
+
+            <div class="work-section__header">
+                <p class="work-section__label">
+                    МОЇ НАПРЯМКИ
+                </p>
+
+                <h2 class="work-section__title">
+                    Напрямки розробки
+                </h2>
+            </div>
+
+            <div class="work-grid">
+
+                <article class="work-card work-card--featured">
+
+                    <p class="work-card__number">
+                        01 / GAME DEVELOPMENT
+                    </p>
+
+                    <h3 class="work-card__title">
+                        Minecraft Development
+                    </h3>
+
+                    <p class="work-card__description">
+                        Розробка власного Minecraft-сервера,
+                        створення плагінів та налаштування
+                        ігрових механік.
+                    </p>
+
+                    <a class="work-card__link"
+                       href="projects.html#gallery">
+                        Переглянути проєкти
+                    </a>
+
+                </article>
+
+                <article class="work-card">
+
+                    <p class="work-card__number">
+                        02 / GAME DEVELOPMENT
+                    </p>
+
+                    <h3 class="work-card__title">
+                        Roblox Development
+                    </h3>
+
+                    <p class="work-card__description">
+                        Створення ігрових механік,
+                        інтерактивних середовищ та власних
+                        проєктів на платформі Roblox.
+                    </p>
+
+                    <a class="work-card__link"
+                       href="projects.html#gallery">
+                        Переглянути проєкти
+                    </a>
+
+                </article>
+
+                <article class="work-card">
+
+                    <p class="work-card__number">
+                        03 / WEB DEVELOPMENT
+                    </p>
+
+                    <h3 class="work-card__title">
+                        Web Development
+                    </h3>
+
+                    <p class="work-card__description">
+                        Створення вебсайтів, робота з HTML,
+                        CSS та розробка зрозумілих
+                        користувацьких інтерфейсів.
+                    </p>
+
+                    <a class="work-card__link"
+                       href="comparison.html">
+                        Вивчити вебтехнології
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="layout-footer">
+        <div class="layout-shell layout-footer__inner">
+            <p class="layout-footer__text">
+                Nerc — Особисте портфоліо · ДЗ 8.1
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
