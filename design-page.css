@@ -470,3 +470,34 @@
 .video__play {
     z-index: 3;
 }
+/* Statistics icons */
+
+.numbers__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    margin-bottom: 12px;
+    color: var(--design-white);
+}
+
+.numbers__icon svg {
+    display: block;
+    width: 34px;
+    height: 34px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Statistics and footer text */
+
+.numbers__value,
+.numbers__label,
+.site-footer__author,
+.site-footer__copyright {
+    color: var(--design-white);
+}
