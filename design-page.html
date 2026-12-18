@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ivan Zhechev's student portfolio and web development practice.">
 
-    <title>Design and Layout — Ostap Ivanenko</title>
+    <title>Design and Layout — Ivan Zhechev</title>
 
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="design-page.css">
@@ -18,48 +19,57 @@
 
         <div class="container first-screen__container">
 
-            <!-- Original navigation from Figma -->
+            <!-- Navigation -->
 
             <nav class="navigation" aria-label="Main navigation">
 
-                <ul class="navigation__list">
+                <details class="navigation__menu">
 
-                    <li class="navigation__item">
-                        <a class="navigation__link" href="#home">HOME</a>
-                    </li>
+                    <summary class="navigation__toggle">
+                        MENU
+                    </summary>
 
-                    <li class="navigation__item">
-                        <a class="navigation__link" href="#about">ABOUT</a>
-                    </li>
+                    <ul class="navigation__list">
 
-                    <li class="navigation__item">
-                        <a class="navigation__link" href="#works">WORKS</a>
-                    </li>
+                        <li class="navigation__item">
+                            <a class="navigation__link" href="#home">HOME</a>
+                        </li>
 
-                    <li class="navigation__item">
-                        <a class="navigation__link" href="#process">PROCESS</a>
-                    </li>
+                        <li class="navigation__item">
+                            <a class="navigation__link" href="#about">ABOUT</a>
+                        </li>
 
-                    <li class="navigation__item">
-                        <a class="navigation__link" href="#contact">CONTACTS</a>
-                    </li>
+                        <li class="navigation__item">
+                            <a class="navigation__link" href="#works">WORKS</a>
+                        </li>
 
-                </ul>
+                        <li class="navigation__item">
+                            <a class="navigation__link" href="#process">PROCESS</a>
+                        </li>
+
+                        <li class="navigation__item">
+                            <a class="navigation__link" href="#contact">CONTACTS</a>
+                        </li>
+
+                    </ul>
+
+                </details>
 
             </nav>
 
+
             <!-- Hero -->
 
-            <section class="hero">
+            <section class="hero" aria-labelledby="hero-title">
 
-                <h1 class="hero__title">
+                <h1 class="hero__title" id="hero-title">
                     Design and Layout
                 </h1>
 
                 <p class="hero__text">
-                    Lorem ipsum dolor sit amet, consectetur
-                    adipiscing elit. Aenean commodo ligula
-                    eget dolor. Aenean massa.
+                    I’m a software engineering student interested in web development.
+                    I enjoy creating clear, functional interfaces and improving my
+                    skills through practical projects.
                 </p>
 
                 <a class="hero__button" href="#contact">
@@ -77,18 +87,19 @@
 
         <!-- About Me -->
 
-        <section class="about-me" id="about">
+        <section class="about-me" id="about"
+                 aria-labelledby="about-title">
 
             <div class="container about-me__container">
 
-                <h2 class="about-me__title">
+                <h2 class="about-me__title" id="about-title">
                     About Me
                 </h2>
 
                 <p class="about-me__text">
-                    Lorem ipsum dolor sit amet, consectetur
-                    adipiscing elit. Aenean commodo ligula
-                    eget dolor. Aenean massa.
+                    I study software engineering and work on practical projects with
+                    HTML, CSS and programming. I value clear structure, thoughtful
+                    design and continuous learning.
                 </p>
 
             </div>
@@ -96,7 +107,7 @@
         </section>
 
 
-        <!-- Numbers -->
+        <!-- Numbers / Works -->
 
         <section class="numbers" id="works"
                  aria-label="My statistics">
@@ -227,23 +238,24 @@
 
         <!-- How I Work -->
 
-        <section class="video" id="process">
+        <section class="video" id="process"
+                 aria-labelledby="process-title">
 
             <div class="container video__container">
 
-                <h2 class="video__title">
+                <h2 class="video__title" id="process-title">
                     How I Work
                 </h2>
 
                 <p class="video__text">
-                    Lorem ipsum dolor sit amet, consectetur
-                    adipiscing elit. Aenean commodo ligula
-                    eget dolor. Aenean massa.
+                    I start by understanding the task and planning the page structure.
+                    Then I build the layout, refine the details and test the result
+                    at different screen sizes.
                 </p>
 
                 <div class="video__preview"
                      role="img"
-                     aria-label="Video preview showing programming code">
+                     aria-label="Decorative preview of programming code with a play symbol">
 
                     <!-- Code editor -->
 
@@ -268,19 +280,19 @@
                             <div class="video__editor-line">
                                 <span class="video__editor-number">29</span>
                                 <span class="video__editor-fold"></span>
-                                <code>    Array.init many (fun idx -&gt;</code>
+                                <code>Array.init many (fun idx -&gt;</code>
                             </div>
 
                             <div class="video__editor-line">
                                 <span class="video__editor-number">30</span>
                                 <span class="video__editor-fold"></span>
-                                <code>        <span class="video__editor-keyword">let</span> index = rand.Next(5)</code>
+                                <code><span class="video__editor-keyword">let</span> index = rand.Next(5)</code>
                             </div>
 
                             <div class="video__editor-line">
                                 <span class="video__editor-number">31</span>
                                 <span class="video__editor-fold"></span>
-                                <code>        (idx, index, fruit.[index]))</code>
+                                <code>(idx, index, fruit.[index]))</code>
                             </div>
 
                             <div class="video__editor-line">
@@ -304,13 +316,13 @@
                             <div class="video__editor-line">
                                 <span class="video__editor-number">35</span>
                                 <span class="video__editor-fold"></span>
-                                <code>    |&gt; Array.sortBy ...</code>
+                                <code>|&gt; Array.sortBy ...</code>
                             </div>
 
                             <div class="video__editor-line">
                                 <span class="video__editor-number">36</span>
                                 <span class="video__editor-fold"></span>
-                                <code>    |&gt; Array.iter ...</code>
+                                <code>|&gt; Array.iter ...</code>
                             </div>
 
                         </div>
@@ -340,7 +352,7 @@
         <div class="container site-footer__container">
 
             <p class="site-footer__author">
-                Ostap Ivanenko
+                Ivan Zhechev
             </p>
 
             <p class="site-footer__copyright">
