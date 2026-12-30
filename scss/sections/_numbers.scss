@@ -1,0 +1,112 @@
+@use "../abstracts/mixins" as mixins;
+@use "../abstracts/tokens" as tokens;
+
+// Numbers section
+
+.numbers {
+    padding: tokens.$numbers-padding 0;
+    background-color: var(--design-primary);
+    color: var(--design-white);
+
+    // Statistics grid
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: tokens.$numbers-grid-gap;
+    }
+
+    // Statistics item
+
+    &__item {
+        @include mixins.flex-layout(column, center, flex-start);
+
+        min-width: 0;
+        text-align: center;
+    }
+
+    // Statistics icon
+
+    &__icon {
+        @include mixins.flex-layout(row, center, center);
+
+        width: tokens.$numbers-icon-size;
+        height: tokens.$numbers-icon-size;
+        margin-bottom: 12px;
+        color: var(--design-white);
+
+        svg {
+            display: block;
+            width: tokens.$numbers-icon-svg-size;
+            height: tokens.$numbers-icon-svg-size;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 1.6;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+    }
+
+    // Statistics value
+
+    &__value {
+        margin: 0;
+        color: var(--design-white);
+        font-size: 21px;
+        font-weight: 600;
+    }
+
+    // Statistics label
+
+    &__label {
+        margin: 2px 0 0;
+        color: var(--design-white);
+        font-size: 14px;
+    }
+
+    // Tablet
+
+    @media (max-width: 900px) {
+        &__grid {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            row-gap: tokens.$numbers-tablet-row-gap;
+        }
+    }
+
+    // Mobile
+
+    @media (max-width: 640px) {
+        padding: tokens.$numbers-mobile-padding 0;
+
+        &__grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: tokens.$numbers-mobile-gap;
+        }
+    }
+
+    // Very narrow phones
+
+    @media (max-width: 380px) {
+        &__grid {
+            column-gap: 12px;
+        }
+
+        &__icon {
+            width: tokens.$numbers-small-icon-size;
+            height: tokens.$numbers-small-icon-size;
+
+            svg {
+                width: tokens.$numbers-small-svg-size;
+                height: tokens.$numbers-small-svg-size;
+            }
+        }
+
+        &__value {
+            font-size: tokens.$numbers-small-value-size;
+        }
+
+        &__label {
+            font-size: tokens.$numbers-small-label-size;
+        }
+    }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "home-work-11",
+  "version": "1.0.0",
+  "description": "Особистий вебсайт-портфоліо для представлення навчальних\r робіт, проєктів та практичних завдань із веброзробки.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "sass:build": "sass scss/main.scss scss/main.css --style=expanded",
+    "sass:watch": "sass --watch scss/main.scss:scss/main.css --style=expanded"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IvanZhechev/nerc-portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/IvanZhechev/nerc-portfolio/issues"
+  },
+  "homepage": "https://github.com/IvanZhechev/nerc-portfolio#readme",
+  "devDependencies": {
+    "sass": "^2.3.0"
+  }
+}
