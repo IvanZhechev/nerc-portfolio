@@ -1,0 +1,119 @@
+// Navigation
+
+.navigation {
+    &--desktop {
+        display: block;
+    }
+
+    &--mobile {
+        display: none;
+    }
+
+    &__list {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 42px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    &__item {
+        margin: 0;
+    }
+
+    &__link {
+        color: var(--design-text);
+        font-size: 14px;
+        font-weight: 500;
+        letter-spacing: 0.08em;
+        text-decoration: none;
+        transition: color 180ms ease;
+
+        &:hover {
+            color: var(--design-primary);
+        }
+    }
+
+    &__menu {
+        position: relative;
+        z-index: 10;
+    }
+
+    &__toggle {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 14px;
+        border: 1px solid var(--design-primary);
+        color: var(--design-primary);
+        background-color: var(--design-white);
+        font-size: 13px;
+        font-weight: 700;
+        cursor: pointer;
+        list-style: none;
+
+        &::-webkit-details-marker {
+            display: none;
+        }
+
+        &::after {
+            content: "+";
+            font-size: 17px;
+        }
+    }
+}
+
+// Open mobile menu indicator
+
+.navigation__menu[open] .navigation__toggle::after {
+    content: "−";
+}
+
+// Tablet navigation
+
+@media (max-width: 900px) {
+    .navigation__list {
+        gap: 25px;
+    }
+}
+
+// Mobile navigation
+
+@media (max-width: 640px) {
+    .navigation {
+        &--desktop {
+            display: none;
+        }
+
+        &--mobile {
+            display: block;
+        }
+
+        &__menu:not([open]) > .navigation__list {
+            display: none;
+        }
+
+        &__menu[open] > .navigation__list {
+            position: absolute;
+            top: calc(100% + 10px);
+            left: 0;
+            z-index: 10;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 16px;
+            width: min(260px, 82vw);
+            padding: 18px;
+            background-color: var(--design-white);
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+        }
+
+        &__link {
+            display: inline-block;
+            padding: 4px 0;
+            font-size: 13px;
+        }
+    }
+}

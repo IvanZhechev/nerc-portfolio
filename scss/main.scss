@@ -1,3 +1,14 @@
 // Main SCSS file
 
+// Base
+@use "base/page";
+
+// Layout
+@use "layout/navigation";
+@use "layout/footer";
+
+// Sections
+@use "sections/hero";
+@use "sections/about";
 @use "sections/numbers";
+@use "sections/video";

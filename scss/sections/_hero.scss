@@ -1,0 +1,105 @@
+// First screen
+
+.first-screen {
+    min-height: 700px;
+    background-color: var(--design-background);
+}
+
+.first-screen__container {
+    min-height: 700px;
+    display: flex;
+    flex-direction: column;
+    padding-top: 75px;
+    padding-bottom: 60px;
+}
+
+// Hero content
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    margin-top: 145px;
+    text-align: left;
+
+    &__title {
+        margin: 0 0 24px;
+        font-size: clamp(2rem, 4vw, 3.25rem);
+        line-height: 1.2;
+    }
+
+    &__text {
+        width: 100%;
+        max-width: 540px;
+        margin: 0 0 30px;
+        color: var(--design-muted);
+        font-size: clamp(0.9rem, 1.2vw, 1rem);
+        line-height: 1.6;
+        overflow-wrap: anywhere;
+    }
+
+    &__button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 225px;
+        min-height: 65px;
+        padding: 20px 35px;
+        background-color: var(--design-primary);
+        color: var(--design-white);
+        font-size: 14px;
+        font-weight: 500;
+        letter-spacing: 0.1em;
+        text-decoration: none;
+        transition:
+            background-color 180ms ease,
+            transform 180ms ease;
+
+        &:hover {
+            background-color: #263F5D;
+            transform: translateY(-2px);
+        }
+    }
+}
+
+// Tablet
+
+@media (max-width: 900px) {
+    .first-screen__container {
+        padding-top: 55px;
+    }
+}
+
+// Mobile
+
+@media (max-width: 640px) {
+    .first-screen {
+        min-height: 0;
+    }
+
+    .first-screen__container {
+        min-height: 620px;
+        padding-top: 32px;
+        padding-bottom: 48px;
+    }
+
+    .hero {
+        margin-top: clamp(80px, 15vh, 120px);
+
+        &__title {
+            margin-bottom: 18px;
+        }
+
+        &__text {
+            margin-bottom: 24px;
+        }
+
+        &__button {
+            min-width: 190px;
+            min-height: 56px;
+            padding: 15px 22px;
+            font-size: 12px;
+        }
+    }
+}
