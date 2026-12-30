@@ -1,1 +1,18 @@
-﻿node_modules/
+﻿# Windows system files
+Thumbs.db
+Desktop.ini
+
+# macOS system files
+.DS_Store
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*~
+
+# Node dependencies
+node_modules/

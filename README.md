@@ -137,31 +137,43 @@
 роботу мобільного меню, переходи та режим
 prefers-reduced-motion.
 
-## ДЗ 11.1 — Первое применение SCSS
+## ДЗ 11.1 — Перше застосування SCSS
 
-Перенос оформления секции Numbers из обычного CSS
-в SCSS с сохранением внешнего вида страницы.
+Перенесення стилів секції Numbers із CSS до SCSS
+зі збереженням поточного оформлення сторінки.
 
 ### Структура SCSS
 
-- scss/main.scss — главный файл проекта
-- scss/abstracts/_tokens.scss — SCSS-переменные
-- scss/abstracts/_mixins.scss — повторно используемые миксины
-- scss/sections/_numbers.scss — стили секции Numbers
-- scss/main.css — скомпилированный CSS-файл
+- scss/main.scss — головний файл проєкту
+- scss/abstracts/_tokens.scss — SCSS-змінні
+- scss/abstracts/_mixins.scss — параметризований міксин
+- scss/sections/_numbers.scss — стилі секції Numbers
+- scss/main.css — згенерований CSS
 
-### Использованные возможности SCSS
+### Використані можливості SCSS
 
-- Variables — переменные для размеров и отступов
-- @use — подключение файлов с пространствами имён
-- Nesting — вложенные правила
-- BEM — формирование селекторов через &
-- Mixins — повторное использование Flexbox-стилей
-- CSS Custom Properties — сохранение общих CSS-переменных
+- Variables — змінні для повторюваних значень
+- @use — модульне підключення файлів із просторами імен
+- Nesting — вкладені правила
+- BEM та & — формування селекторів
+- Mixins — повторне використання Flexbox-стилів
+- CSS Custom Properties — збереження CSS-змінних
 
-### Сборка проекта
+### Збірка проєкту
 
-Для установки зависимостей:
+Встановлення залежностей: `npm install`.
 
-```bash
-npm install
+Компіляція SCSS у CSS: `npm run sass:build`.
+
+Автоматична компіляція після змін: `npm run sass:watch`.
+
+Вхідний файл — `scss/main.scss`.
+Згенерований файл `scss/main.css` підключений до
+сторінки `design-page.html`.
+
+### Перевірка результату
+
+Компіляцію перевірено командою `npm run sass:build`.
+SCSS-файли компілюються без помилок.
+Згенерований CSS містить стилі секції Numbers
+та зберігає потрібні CSS Custom Properties.
